@@ -1,0 +1,2 @@
+# CollegeCart
+ CollegeCart (🚧 In Progress)  A location-based marketplace built with Next.js, MongoDB, Express, React, and Tailwind CSS, designed to help 50,000+ students across 100+ colleges connect and trade items seamlessly.  🔹 Features: Secure Listings & Transactions – Backend APIs for authentication, item management, and payments. College-Specific Browsing – Google Maps API integration for location-based item discovery. User-Friendly Interface – Intuitive UI/UX for a smooth buying and selling experience. 🚀 Currently in development – stay tuned for updates!
